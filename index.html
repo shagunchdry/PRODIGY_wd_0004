@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shagun Sirohi | Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(-45deg,#1d2671,#c33764,#0f2027,#203a43);
+    background-size:400% 400%;
+    animation:bg 12s ease infinite;
+    color:white;
+}
+
+@keyframes bg{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* Navbar */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    position:sticky;
+    top:0;
+    backdrop-filter:blur(15px);
+    background:rgba(255,255,255,0.08);
+    z-index:100;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:700;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#ffd369;
+}
+
+/* Hero */
+.hero{
+    min-height:100vh;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    align-items:center;
+    padding:50px 8%;
+    gap:40px;
+}
+
+.hero-text h3{
+    color:#ffd369;
+    margin-bottom:10px;
+}
+
+.hero-text h1{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    line-height:1.8;
+    color:#f1f1f1;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 30px;
+    background:#ffd369;
+    color:#111;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+.hero-image{
+    display:flex;
+    justify-content:center;
+}
+
+.hero-image img{
+    width:320px;
+    height:320px;
+    border-radius:25px;
+    object-fit:cover;
+    border:3px solid rgba(255,255,255,0.3);
+    backdrop-filter:blur(10px);
+}
+
+/* Glass Box */
+.glass{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,0.15);
+    border-radius:20px;
+    padding:40px;
+    margin:40px 8%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:30px;
+    font-size:38px;
+}
+
+/* Skills */
+.skill{
+    margin:20px 0;
+}
+
+.skill span{
+    display:block;
+    margin-bottom:8px;
+}
+
+.bar{
+    height:12px;
+    background:rgba(255,255,255,0.2);
+    border-radius:20px;
+}
+
+.fill{
+    height:100%;
+    border-radius:20px;
+    background:#ffd369;
+}
+
+.html{width:95%;}
+.css{width:90%;}
+.js{width:85%;}
+.git{width:80%;}
+
+/* Projects */
+.project-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.project{
+    background:rgba(255,255,255,0.1);
+    padding:25px;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.project:hover{
+    transform:translateY(-10px);
+}
+
+.project h3{
+    margin-bottom:10px;
+    color:#ffd369;
+}
+
+/* Timeline */
+.timeline{
+    border-left:3px solid #ffd369;
+    padding-left:30px;
+}
+
+.timeline-item{
+    margin-bottom:30px;
+}
+
+.timeline-item h3{
+    color:#ffd369;
+}
+
+/* Contact */
+form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+input, textarea{
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    outline:none;
+}
+
+button{
+    padding:15px;
+    border:none;
+    border-radius:30px;
+    background:#ffd369;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:30px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+    .hero{
+        grid-template-columns:1fr;
+        text-align:center;
+    }
+
+    nav{
+        flex-direction:column;
+    }
+
+    nav ul{
+        margin-top:15px;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero-text h1{
+        font-size:40px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">SS.</div>
+
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+
+    <div class="hero-text">
+        <h3>WELCOME TO MY PORTFOLIO</h3>
+
+        <h1>Hi, I'm <br>Shagun Sirohi</h1>
+
+        <p>
+            A passionate web developer who loves building
+            attractive, responsive and user-friendly websites.
+            I enjoy turning ideas into reality through code.
+        </p>
+
+        <a href="#contact" class="btn">Let's Connect</a>
+    </div>
+
+    <div class="hero-image">
+        <img src="https://via.placeholder.com/320" alt="Profile">
+    </div>
+
+</section>
+
+<section class="glass" id="about">
+
+    <h2 class="section-title">About Me</h2>
+
+    <p style="text-align:center;line-height:1.8;">
+        I am an aspiring web developer with knowledge of HTML,
+        CSS and JavaScript. I continuously improve my skills
+        by building projects and learning modern technologies.
+        My goal is to create websites that are both visually
+        appealing and highly functional.
+    </p>
+
+</section>
+
+<section class="glass" id="skills">
+
+    <h2 class="section-title">Skills</h2>
+
+    <div class="skill">
+        <span>HTML</span>
+        <div class="bar"><div class="fill html"></div></div>
+    </div>
+
+    <div class="skill">
+        <span>CSS</span>
+        <div class="bar"><div class="fill css"></div></div>
+    </div>
+
+    <div class="skill">
+        <span>JavaScript</span>
+        <div class="bar"><div class="fill js"></div></div>
+    </div>
+
+    <div class="skill">
+        <span>Git & GitHub</span>
+        <div class="bar"><div class="fill git"></div></div>
+    </div>
+
+</section>
+
+<section class="glass" id="projects">
+
+    <h2 class="section-title">Projects</h2>
+
+    <div class="project-grid">
+
+        <div class="project">
+            <h3>Landing Page</h3>
+            <p>Responsive landing page with modern UI.</p>
+        </div>
+
+        <div class="project">
+            <h3>Stopwatch App</h3>
+            <p>Stopwatch with start, stop and lap features.</p>
+        </div>
+
+        <div class="project">
+            <h3>Tic Tac Toe</h3>
+            <p>Interactive game built using JavaScript.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="glass" id="education">
+
+    <h2 class="section-title">Education</h2>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+            <h3>Graduation</h3>
+            <p>Pursuing Bachelor's Degree.</p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>Web Development</h3>
+            <p>Learning through projects and internships.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="glass" id="contact">
+
+    <h2 class="section-title">Contact Me</h2>
+
+    <form onsubmit="sendMessage(event)">
+        <input type="text" placeholder="Your Name" required>
+
+        <input type="email" placeholder="Your Email" required>
+
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+
+</section>
+
+<footer>
+    © 2026 Shagun Sirohi • Prodigy Infotech Task-04 Portfolio Website
+</footer>
+
+<script>
+function sendMessage(e){
+    e.preventDefault();
+    alert("Thank you! Your message has been received.");
+}
+</script>
+
+</body>
+</html>
